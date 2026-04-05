@@ -12,8 +12,9 @@ Basically, if it involves code, physics, and a healthy dose of tea — I’m in.
 
 ##  🔭  Projects
 **In Progress**
-- Personal summer project 
-- Learning DevOps, Golang
+- Startup
+- DevOps
+- Golang
 
 **Completed in 2025**
 - [x] [Bachelor's Thesis: Lunar Satellite Constelation for Comms and PNT](https://github.com/ndanilo8/bachelor-thesis) Grade 5/5  

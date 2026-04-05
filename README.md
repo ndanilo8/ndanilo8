@@ -1,9 +1,11 @@
 ## Intro
 Hi, I'm Danilo!
 - 🚀 **Aerospace?** Yep.
-- 💻 **Backend?** Absolutely.
+- 🔧 **Embedded systems?** Yep.
+- 💻 **Offensive Security** Yep.
+- 💻 **Backend?** Yep.
 - 🎨 **Frontend?** Yeah... not my favorite, but I handle it
-- 🔧 **Embedded systems?** No hesitation.
+
 
 Basically, if it involves code, physics, and a healthy dose of tea — I’m in.  
 
@@ -25,8 +27,10 @@ Basically, if it involves code, physics, and a healthy dose of tea — I’m in.
 
 ## 📈 Stats
 
+<!-- (seems dead) will need private vercel deployment.. cant bother with it right now.
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ndanilo8&hide=assembly,html,batchfile,processing&theme=github_dark&langs_count=5)](https://github.com/ndanilo8/ndanilo8)
 [![ndanilo8's GitHub stats](https://github-readme-stats.vercel.app/api?username=ndanilo8&theme=github_dark&show_icons=true&count_private=true&hide=prs,issues&line_height=30)](https://github.com/ndanilo8/ndanilo8)
+-->
 
 For the Lulz
 

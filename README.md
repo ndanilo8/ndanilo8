@@ -1,20 +1,19 @@
  ## Intro
   Hi, I'm Danilo.
 
-  - 🚀 Aerospace — yep
-  - 🔧 Embedded systems — yep
-  - 💻 Offensive security — yep
-  - 💻 Backend — yep
-  - 🎨 Frontend — ships it when needed
+  - 🚀 Aerospace
+  - 🔧 Embedded systems
+  - 💻 Cybersecurity (Pentesting/Red Team)
+  - 💻 FullStack Dev
 
   If it involves code, physics, and a healthy dose of tea — I'm in.
 
   ## 🔭 Projects
 
   **In progress (2026)**
+  - Masters in Space Engineering
   - SaaS startup
-  - DevOps tooling + homelab CI/CD
-  - Go services
+  - Homelab + DevOps
 
   **Completed in 2025**
   - Bachelor's thesis: lunar satellite constellation for comms and PNT — grade 5/5
@@ -22,3 +21,4 @@
   - DevOps and security projects
   - Discord bots
   - Standoff365 red team events
+  - Learned Golang

@@ -6,7 +6,7 @@
   - 💻 Cybersecurity (Pentesting/Red Team)
   - 💻 FullStack Dev
 
-  If it involves code, physics, and a healthy dose of tea — I'm in.
+  If it involves code and a healthy dose of tea — I'm in.
 
   ## 🔭 Projects
 
